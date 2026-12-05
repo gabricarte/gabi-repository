@@ -1,9 +1,0 @@
-<component name="libraryTable">
-  <library name="gift">
-    <CLASSES>
-      <root url="jar://$PROJECT_DIR$/flower/src/gift.jar!/" />
-    </CLASSES>
-    <JAVADOC />
-    <SOURCES />
-  </library>
-</component>
